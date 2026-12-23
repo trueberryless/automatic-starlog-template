@@ -1,11 +1,10 @@
 ---
 import type { GetStaticPaths, InferGetStaticPropsType } from "astro";
 
-import { isMainPackage, packageNameToSlug } from "../../../../libs/package";
-import { getReleaseDescription, getReleases } from "../../../../libs/release";
-
 import ReleaseDetail from "../../../../components/ReleaseDetail.astro";
 import Layout from "../../../../layouts/Layout.astro";
+import { isMainPackage, packageNameToSlug } from "../../../../libs/package";
+import { getReleaseDescription, getReleases } from "../../../../libs/release";
 
 export const getStaticPaths = (async () => {
   const releases = await getReleases();
